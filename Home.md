@@ -42,3 +42,7 @@ Now combine these two things and write your arrays in your sketch:
       8, 8, 6, 16, 16, 16, 8, 8, 8,
       8, 8, 8, 16, 16, 16, 16, 8, 8, 2,
       2};
+
+The helper header file called pitches.h contains all the frequencies for various notes.
+
+Watch out for sharps and flats in the sheet music. If you miss them the melody will sound really off. In the case of Axel F there's a flat on B4. *pitches.h* doesn't have a B Flat but A sharp is the same thing so we us it instead.
